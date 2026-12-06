@@ -284,18 +284,22 @@ p {
     margin-top: 7px;
 }
 
-.methods-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
+/* Compact research methods layout */
+
+.methods-list {
+    margin-top: 12px;
+    margin-bottom: 10px;
 }
 
-.methods-grid h3 {
-    margin-top: 5px;
-}
-
-.methods-grid p {
+.methods-list p {
     font-size: 15px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+.methods-list strong {
+    font-weight: 600;
+    color: var(--heading);
 }
 
 ul {
@@ -364,11 +368,6 @@ footer {
         gap: 12px;
     }
 
-    .methods-grid {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
 }
 
 </style>
@@ -377,6 +376,7 @@ footer {
 <body>
 
 <header>
+
     <div class="navbar">
 
         <a class="brand" href="#">Lanfang An</a>
@@ -388,10 +388,11 @@ footer {
             <a href="#talks">Invited Talks</a>
             <a href="#experience">Experience</a>
             <a href="#honors">Honors</a>
-            <a href="CV.pdf" target="_blank">CV</a>
+            <a href="CV.pdf" target="_blank" rel="noopener">CV</a>
         </nav>
 
     </div>
+
 </header>
 
 <div class="container">
@@ -419,23 +420,29 @@ footer {
         <div class="social-links">
 
             <a href="mailto:anlanfang253@gmail.com">
+
                 <svg viewBox="0 0 24 24"
                      fill="none" stroke="currentColor"
                      stroke-width="1.6">
                     <rect x="3" y="5" width="18" height="14" rx="2"/>
                     <path d="M3 6l9 7 9-7"/>
                 </svg>
+
                 Email
+
             </a>
 
-            <a href="CV.pdf" target="_blank">
+            <a href="CV.pdf" target="_blank" rel="noopener">
+
                 <svg viewBox="0 0 24 24"
                      fill="none" stroke="currentColor"
                      stroke-width="1.6">
                     <path d="M6 3h8l4 4v14H6z"/>
                     <path d="M14 3v5h5M9 12h6M9 16h6"/>
                 </svg>
+
                 CV
+
             </a>
 
             <a href="https://orcid.org/"
@@ -504,14 +511,23 @@ footer {
     <div class="tags">
 
         <span class="tag">Entrepreneurship</span>
+
         <span class="tag">New Venture Resourcing</span>
+
         <span class="tag">Entrepreneurial Signaling</span>
+
         <span class="tag">Entrepreneurial Finance</span>
+
         <span class="tag">Innovation and Technology Commercialization</span>
+
         <span class="tag">Interorganizational Networks</span>
+
         <span class="tag">Strategy and Organizational Environments</span>
+
         <span class="tag">Organizational Behavior</span>
+
         <span class="tag">Computational Text Analysis</span>
+
         <span class="tag">Natural Language Processing</span>
 
     </div>
@@ -655,58 +671,37 @@ footer {
     </div>
 
 
+    <!-- COMPACT RESEARCH METHODS -->
+
     <h3>Research Methods &amp; Technical Skills</h3>
 
-    <div class="methods-grid">
+    <div class="methods-list">
 
-        <div>
+        <p>
+            <strong>Computational Methods:</strong>
+            Natural language processing (NLP), topic modeling,
+            sentiment analysis, and large-scale text analytics.
+        </p>
 
-            <h3>Computational Methods</h3>
+        <p>
+            <strong>Quantitative Methods:</strong>
+            Panel and longitudinal data analysis,
+            generalized linear models, ordered choice models,
+            count-data models, moderation and interaction analysis,
+            robustness and sensitivity analysis.
+        </p>
 
-            <p>
-                Natural language processing (NLP),
-                topic modeling, sentiment analysis,
-                and large-scale text analytics.
-            </p>
+        <p>
+            <strong>Software:</strong>
+            Python, Stata, SPSS, AMOS.
+        </p>
 
-        </div>
-
-        <div>
-
-            <h3>Quantitative Methods</h3>
-
-            <p>
-                Panel and longitudinal data analysis,
-                generalized linear models,
-                ordered choice models,
-                count-data models,
-                moderation and interaction analysis,
-                robustness and sensitivity analysis.
-            </p>
-
-        </div>
-
-        <div>
-
-            <h3>Software</h3>
-
-            <p>
-                Python, Stata, SPSS, AMOS
-            </p>
-
-        </div>
-
-        <div>
-
-            <h3>Languages</h3>
-
-            <p>
-                Chinese — Native<br>
-                Korean — Professional proficiency (TOPIK Level 6)<br>
-                English — Academic working proficiency
-            </p>
-
-        </div>
+        <p>
+            <strong>Languages:</strong>
+            Chinese (Native);
+            Korean (Professional proficiency, TOPIK Level 6);
+            English (Academic working proficiency).
+        </p>
 
     </div>
 
